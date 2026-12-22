@@ -1,5 +1,5 @@
 
-# Online Python - IDE, Editor, Compiler, Interpreter
+# Muestra 5 tablas de multiplicar a partir del número que escribas
 
 
 num1 = int(input("Inserte numero: "))
