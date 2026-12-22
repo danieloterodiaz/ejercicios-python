@@ -1,2 +1,8 @@
 # ejercicios-python
 Ejercicios de Python de 1º de SMR
+# Ejercicios de Python
+
+Ejercicios que hago en 1º de Sistemas Microinformáticos y Redes (SMR).
+
+## Contenido
+- Bucles con for
