@@ -1,3 +1,4 @@
+# Dibuja un cohete con el tronco tan alto como el numero que escribas
 num1 = int(input("Inserte un numero: "))
 print (" /\\ ")
 print ("/  \\")
