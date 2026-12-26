@@ -6,3 +6,4 @@ Ejercicios que hago en 1º de Sistemas Microinformáticos y Redes (SMR).
 
 ## Contenido
 - Bucles con for
+- Condiciones con if, elif y else
