@@ -8,3 +8,6 @@ elif nota >= 5:
     print("Aprobado")
 else:
     print("Suspendido")
+while nota < 0 or nota > 10:
+    print("Nota no valida.")
+    nota = float(input("Introduce la nota: "))    
