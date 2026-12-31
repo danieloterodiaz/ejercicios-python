@@ -8,3 +8,5 @@ Ejercicios que hago en 1º de Sistemas Microinformáticos y Redes (SMR).
 - Bucles con for
 - Condiciones con if, elif y else
 - Bucles con while
+- Numeros al azar con random
+- Comprobar lo que escribe el usuario con isdigit
